@@ -1,14 +1,9 @@
-<<<<<<< HEAD
-# ILS17: Al Clinical Lab & Drug Interaction System
-
-ILS17 is a Python application that extracts laboratory values from text and PDF reports and checks them against clinical rules. It flags abnormal and critical results and detects drug-drug and drug-laboratory interactions, graded by severity. Analysis logic and clinical data are kept separate from the interface. Results appear in a Streamlit dashboard and can be exported as a PDF report, to support early clinical review.
-=======
-
 
 # ILS17: AI Clinical Lab and Drug Interaction System
 
 ILS17 is a Python-based clinical decision-support application that processes laboratory reports from text and PDF inputs to identify abnormal and critical results, evaluate clinical conditions using predefined rules, and detect potential drug–drug and drug–laboratory interactions. It combines automated data extraction, rule-based clinical analysis, and severity classification in a modular system, presenting structured findings through an interactive Streamlit dashboard with downloadable PDF reports to support preliminary clinical review.
 
+---
 
 ## Screenshots
 
@@ -35,7 +30,6 @@ ILS17 is a Python-based clinical decision-support application that processes lab
 ### 6. Generated Clinical Report
 
 ![Generated Clinical Report](screenshots/clinical_report.png)
->>>>>>> 224e1f6 (Update ILS17 README and add application screenshots)
 
 ---
 
@@ -113,23 +107,7 @@ git clone https://github.com/algomate17/ils17-lab-expert-system.git
 cd ils17-lab-expert-system
 ```
 
-<<<<<<< HEAD
-
-## Structure
-
-- core/ → analysis logic  
-- data/ → clinical datasets  
-- app.py → processing pipeline  
-- streamlit_app.py → UI  
-- requirements.txt → dependencies  
-
----
-
-
-## Run Locally
-=======
 ### 2. Install Dependencies
->>>>>>> 224e1f6 (Update ILS17 README and add application screenshots)
 
 ```bash
 pip install -r requirements.txt
@@ -140,18 +118,6 @@ pip install -r requirements.txt
 ```bash
 streamlit run streamlit_app.py
 ```
-<<<<<<< HEAD
-
----
-
-## Author
-
-**Jeet Maru**
-
-LinkedIn: [jeetmaru17](https://www.linkedin.com/in/jeetmaru17)
-
-=======
->>>>>>> 224e1f6 (Update ILS17 README and add application screenshots)
 
 Once the application starts, Streamlit will provide a local URL through which the dashboard can be accessed in a web browser.
 
