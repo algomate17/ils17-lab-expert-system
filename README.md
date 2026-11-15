@@ -1,6 +1,6 @@
 # ILS17: Al Clinical Lab & Drug Interaction System
 
-ILS17 is a Python application that extracts laboratory values from text and PDF reports and checks them against clinical rules. It flags abnormal and critical results and detects drug-drug and drug- laboratory interactions, graded by severity. Analysis logic and clinical data are kept separate from the interface. Results appear in a Streamlit dashboard and can be exported as a PDF report, to support early clinical review.
+ILS17 is a Python application that extracts laboratory values from text and PDF reports and checks them against clinical rules. It flags abnormal and critical results and detects drug-drug and drug-laboratory interactions, graded by severity. Analysis logic and clinical data are kept separate from the interface. Results appear in a Streamlit dashboard and can be exported as a PDF report, to support early clinical review.
 
 ---
 
