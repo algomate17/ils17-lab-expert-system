@@ -135,4 +135,4 @@ ILS17 is not a substitute for professional medical judgement, clinical diagnosis
 
 **Jeet Maru**
 
-[LinkedIn](https://www.linkedin.com/in/jeetmaru17)
+LinkedIn: [jeetmaru17](<https://www.linkedin.com/in/jeetmaru17>)
