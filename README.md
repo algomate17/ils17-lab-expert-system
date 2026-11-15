@@ -65,15 +65,18 @@ The system is designed to assist in early detection of risk patterns and support
 ---
 
 
-## 👤 Author
-
-Jeet M.
-
-
-## ▶ Run Locally
+##  Run Locally
 
 ```bash
 pip install -r requirements.txt
 streamlit run streamlit_app.py
+
+
+##  Author
+
+**Jeet Maru**
+
+LinkedIn: [jeetmaru17](<https://www.linkedin.com/in/jeetmaru17>)
+
 
 
