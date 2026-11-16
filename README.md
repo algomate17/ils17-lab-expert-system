@@ -1,5 +1,5 @@
 
-# ILS17: AI Clinical Lab and Drug Interaction System
+# ILS17: Medical Report Analyzer
 
 ILS17 is a Python-based clinical decision-support application that processes laboratory reports from text and PDF inputs to identify abnormal and critical results, evaluate clinical conditions using predefined rules, and detect potential drug–drug and drug–laboratory interactions. It combines automated data extraction, rule-based clinical analysis, and severity classification in a modular system, presenting structured findings through an interactive Streamlit dashboard with downloadable PDF reports to support preliminary clinical review.
 
